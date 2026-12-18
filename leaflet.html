@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Map | Marc Joshua A. Yap</title>
+  <!-- Fonts (techno look). If offline, the browser uses a fallback font. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR (same on every page) ========== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">&lt;<span>M</span>/&gt;</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="leaflet.html" class="active">Map</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="section">
+      <p class="eyebrow mono">// LOCATIONS</p>
+      <h2 class="title">My <em>Map</em></h2>
+
+      <div class="contact-layout">
+        <div>
+          <button class="btn" id="findMeBtn" type="button" style="margin-bottom:10px">&#128205; FIND MY LOCATION</button>
+          <div id="map"></div>
+        </div>
+        <div class="card">
+          <h3>Location Markers</h3>
+          <div class="location-list" id="locationList"></div>
+        </div>
+      </div>
+      <p class="note mono">TIP: click anywhere on the map to read its coordinates, then fix a pin in js/script.js.</p>
+
+    </section>
+
+  </main>
+
+  <footer>&copy; 2026 Marc Joshua A. Yap &bull; Northern Bukidnon State College &bull; <span class="mono">SYSTEM ONLINE &#9679;</span></footer>
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
