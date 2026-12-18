@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Home | Marc Joshua A. Yap</title>
+  <!-- Fonts (techno look). If offline, the browser uses a fallback font. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR (same on every page) ========== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">&lt;<span>M</span>/&gt;</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html" class="active">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="leaflet.html">Map</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="section hero">
+      <!-- Photo is images/profile.jpg -->
+      <img class="avatar" src="images/profile.jpg" alt="Marc Joshua A. Yap"
+           onerror="this.onerror=null; this.src='data:image/svg+xml;utf8,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 width=%27280%27 height=%27280%27%3E%3Crect width=%27100%25%27 height=%27100%25%27 fill=%27%23e3fbee%27/%3E%3Ctext x=%2750%25%27 y=%2750%25%27 fill=%27%23007a3d%27 font-size=%2722%27 text-anchor=%27middle%27 font-family=%27monospace%27%3EYOUR PHOTO%3C/text%3E%3C/svg%3E'">
+      <div class="hero-text">
+        <p class="eyebrow mono">&gt; HELLO, I'M</p>
+        <h1>MARC JOSHUA <em>A. YAP</em></h1>
+        <p class="tagline mono" id="typing" data-words="Computer Science Student|Aspiring Web Developer|From Tankulan, Manolo Fortich"></p>
+        <div class="badges">
+          <span class="badge">Computer Science</span>
+          <span class="badge">NBSC</span>
+          <span class="badge">Web Developer</span>
+        </div>
+        <p>Hello, my name is <strong>Marc Joshua A. Yap</strong>, a Computer Science student of Northern Bukidnon State College (NBSC). I am from Tankulan, Manolo Fortich, Bukidnon, and I am still studying at NBSC.</p>
+        <br>
+        <a class="btn" href="about.html">ABOUT ME</a>
+        <a class="btn ghost" href="contact.html">GET IN TOUCH</a>
+      </div>
+    </section>
+
+    <section class="section" id="quick">
+      <p class="eyebrow mono">// EXPLORE</p>
+      <h2 class="title">Quick <em>Links</em></h2>
+      <div class="grid">
+        <a class="card reveal" href="about.html"><h3>&#128100; About</h3><p>Skills, hobbies and awards.</p></a>
+        <a class="card reveal" href="education.html"><h3>&#127891; Education</h3><p>My school timeline.</p></a>
+        <a class="card reveal" href="portfolio.html"><h3>&#128187; Portfolio</h3><p>My activities and projects.</p></a>
+        <a class="card reveal" href="leaflet.html"><h3>&#128506; Map</h3><p>12 places around Tankulan.</p></a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>&copy; 2026 Marc Joshua A. Yap &bull; Northern Bukidnon State College &bull; <span class="mono">SYSTEM ONLINE &#9679;</span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>

@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About | Marc Joshua A. Yap</title>
+  <!-- Fonts (techno look). If offline, the browser uses a fallback font. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR (same on every page) ========== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">&lt;<span>M</span>/&gt;</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="portfolio.html">Portfolio</a></li>
+        <li><a href="leaflet.html">Map</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="section">
+      <p class="eyebrow mono">// 01 &mdash; ABOUT</p>
+      <h2 class="title">About <em>Me</em></h2>
+      <div class="card reveal">
+        <p>Hello, my name is <strong>Marc Joshua A. Yap</strong>, a Computer Science student of Northern Bukidnon State College (NBSC). I am currently still studying at NBSC.</p>
+        <br>
+        <p>I am from Tankulan, Manolo Fortich, Bukidnon. Mr. Wok Eatery is my home and workplace.</p>
+        <br>
+        <p>When I am free or not studying, I mostly watch movies, play games, and read a lot of novels and fiction.</p>
+      </div>
+    </section>
+
+    <section class="section" id="skills">
+      <p class="eyebrow mono">// 02 &mdash; SKILLS</p>
+      <h2 class="title">My <em>Skills</em></h2>
+      <div class="grid">
+        <!-- Skill bars: change --level to a number from 0% to 100% -->
+        <div class="card reveal">
+          <h3>Web Development</h3>
+          <div class="skill">HTML<div class="bar"><span style="--level:85%"></span></div></div>
+          <div class="skill">CSS<div class="bar"><span style="--level:75%"></span></div></div>
+          <div class="skill">JavaScript<div class="bar"><span style="--level:60%"></span></div></div>
+        </div>
+        <div class="card reveal">
+          <h3>Programming</h3>
+          <div class="skill">C Language<div class="bar"><span style="--level:55%"></span></div></div>
+          <div class="skill">Python<div class="bar"><span style="--level:45%"></span></div></div>
+        </div>
+        <div class="card reveal">
+          <h3>Tools</h3>
+          <ul><li>VS Code</li><li>Git &amp; GitHub</li><li>Vercel</li><li>Leaflet.js</li></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="extras">
+      <p class="eyebrow mono">// 03 &mdash; MORE</p>
+      <h2 class="title">Hobbies &amp; <em>Awards</em></h2>
+      <div class="grid">
+        <div class="card reveal">
+          <h3>Hobbies</h3>
+          <ul><li>Watching movies</li><li>Playing games</li><li>Reading novels and fiction</li></ul>
+        </div>
+        <div class="card reveal">
+          <h3>Awards</h3>
+          <!-- TODO: replace with your real awards -->
+          <ul><li>Add your award here</li><li>Add your award here</li></ul>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>&copy; 2026 Marc Joshua A. Yap &bull; Northern Bukidnon State College &bull; <span class="mono">SYSTEM ONLINE &#9679;</span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
