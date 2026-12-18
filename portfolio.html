@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Portfolio | Marc Joshua A. Yap</title>
+  <!-- Fonts (techno look). If offline, the browser uses a fallback font. -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@500;700;900&family=Rajdhani:wght@400;500;600&family=Share+Tech+Mono&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- ========== NAVBAR (same on every page) ========== -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="logo">&lt;<span>M</span>/&gt;</a>
+      <button class="menu-btn" id="menuBtn" aria-label="Toggle menu">&#9776;</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="home.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="portfolio.html" class="active">Portfolio</a></li>
+        <li><a href="leaflet.html">Map</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main class="container">
+
+    <section class="section">
+      <p class="eyebrow mono">// MY WORK</p>
+      <h2 class="title">My <em>Projects</em></h2>
+      <!-- Filter buttons and cards are built by script.js from the "projects" list.
+           To add a project, edit that list - no HTML needed. -->
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="projectGrid"></div>
+    </section>
+
+  </main>
+
+  <footer>&copy; 2026 Marc Joshua A. Yap &bull; Northern Bukidnon State College &bull; <span class="mono">SYSTEM ONLINE &#9679;</span></footer>
+  <script src="js/script.js"></script>
+</body>
+</html>
